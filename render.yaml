@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: bihar-telegram-bot
+    runtime: python
+    plan: free
+    buildCommand: "true"
+    startCommand: python3 bot.py
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false

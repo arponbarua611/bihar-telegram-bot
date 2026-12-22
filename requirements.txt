@@ -1,0 +1,1 @@
+# কোনো বাইরের প্যাকেজ লাগে না — bot.py শুধু Python standard library ব্যবহার করে।
