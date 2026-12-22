@@ -104,6 +104,7 @@ export function normalize(text) {
   if (!text) return "";
   let t = String(text).trim().toLowerCase();
   t = t.replaceAll("য়", "য").replaceAll("ড়", "ড").replaceAll("ঢ়", "ঢ");
+  t = t.replaceAll("\u09df", "\u09af").replaceAll("\u09dc", "\u09a1").replaceAll("\u09dd", "\u09a2");
   t = t.replaceAll("়", "");
   t = t.replaceAll("‌", "").replaceAll("‍", "");
   return t.split(/\s+/).filter(Boolean).join(" ");
