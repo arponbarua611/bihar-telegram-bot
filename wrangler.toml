@@ -1,0 +1,9 @@
+# বৌদ্ধ বিহার ডিরেক্টরি টেলিগ্রাম বট — Cloudflare Worker
+# ডিপ্লয়: wrangler deploy
+# Secret বসানো (টোকেন কখনো এই ফাইলে লিখবেন না):
+#   wrangler secret put TELEGRAM_BOT_TOKEN
+#   wrangler secret put WEBHOOK_SECRET
+name = "bihar-telegram-bot"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
